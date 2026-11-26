@@ -44,7 +44,7 @@ dot -Tpdf saida.dot -o saida.pdf
 
 ## 👥 Equipe
 
-- [Kaua Teixeira Nascimento](https://github.com/reireymond)
+- [Kaua Teixeira Nascimento](https://github.com/Hey-Reymond)
 - [Gabriel Mendonça de Oliveira](https://github.com/bielbieloliveirag8-eng)
 - [Felipe de Castro Leal Ribeiro](https://github.com/FelipsCrl)
 - [Sofia Maria Jesus Leal](https://github.com/sofialeall01)
